@@ -1,0 +1,100 @@
+body {
+            background: rgb(68, 208, 255);  
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 15px;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .calculator {
+            background-color: #e0e9f0;
+            width: 320px;
+            padding: 25px 20px 30px 20px;
+            border-radius: 50px 15px 50px 15px;
+            box-shadow: 10px 10px 0 #8fa3b8;
+            border: 3px solid #6f86a0;
+        }
+        .display {
+            background-color: #d0deed;
+            border-radius: 30px 5px 30px 5px;
+            padding: 15px 10px;
+            margin-bottom: 25px;
+            border: 3px solid white;
+            box-shadow: inset 2px 2px 5px #5f748b;
+        }
+        
+        .display input {
+            width: 100%;
+            background-color: transparent;
+            border: none;
+            font-size: 42px;
+            text-align: right;
+            font-family: 'Courier New', monospace;
+            color: #1a2b3c;
+            font-weight: bold;
+        }
+        .keys {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 12px;
+        }
+        .keys button {
+            background-color: #f0f8ff;
+            border: 3px solid #8fa3b8;
+            font-size: 28px;
+            padding: 18px 5px;
+            font-weight: bold;
+            color: #1e3a5f;
+            box-shadow: 0 5px 0 #6f86a0;
+            cursor: pointer;
+        }
+        .keys button:active {
+            transform: translateY(4px);
+            box-shadow: 0 1px 0 #6f86a0;
+        }
+        .keys button:nth-child(1) { border-radius: 40px 10px 40px 10px; }  
+        .keys button:nth-child(2) { border-radius: 10px 40px 10px 40px; }  
+        .keys button:nth-child(3) { border-radius: 50px 5px 50px 5px; }    
+        .keys button:nth-child(4) { border-radius: 5px 50px 5px 50px; }    
+        .keys button:nth-child(5) { border-radius: 30px 20px 30px 20px; } 
+        .keys button:nth-child(6) { border-radius: 20px 30px 20px 30px;}
+        .keys button:nth-child(7) { border-radius: 60px 5px 60px 5px; }   
+        .keys button:nth-child(8) { border-radius: 5px 60px 5px 60px; }    
+        .keys button:nth-child(9) { border-radius: 45px 15px 45px 15px; }  
+        .keys button:nth-child(10) { border-radius: 15px 45px 15px 45px; } 
+        .keys button:nth-child(11) { border-radius: 55px 8px 55px 8px; }   
+        .keys button:nth-child(12) { border-radius: 8px 55px 8px 55px; }   
+        .keys button:nth-child(13) { border-radius: 35px 25px 35px 25px; }
+        .keys button:nth-child(14) { border-radius: 25px 35px 25px 35px; }
+          .keys button:nth-child(15) { border-radius: 70px 5px 70px 5px; }   
+        .keys button:nth-child(16) { border-radius: 5px 70px 5px 70px; }   
+        .operator {
+            background-color: #d4e2f0 !important;
+            border-color: #6f86a0 !important;
+        }
+        .clear-row {
+            margin-top: 20px;
+        }
+        
+        .clear-btn {
+            background-color: #d4e2f0;
+            border: 4px solid #6f86a0;
+            font-size: 32px;
+            padding: 18px 0;
+            width: 100%;
+            font-weight: bold;
+            color: #1e3a5f;
+            box-shadow: 0 5px 0 #4f637b;
+            cursor: pointer;
+            border-radius: 80px 10px 80px 10px;
+        }
+        
+        .clear-btn:active {
+            transform: translateY(4px);
+            box-shadow: 0 1px 0 #4f637b;
+        }
+        .equal {
+            background-color: #c4d4e8 !important;
+        }
